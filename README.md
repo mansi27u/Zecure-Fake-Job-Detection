@@ -122,7 +122,6 @@ The backend loads this pipeline to process job descriptions and generate predict
 - Integration with external job-platform verification sources.
 - Domain and company reputation analysis.
 - Explainable AI for identifying suspicious job-posting patterns.
-- Improved OCR-based extraction from uploaded job-posting images.
 
 ## Disclaimer
 
